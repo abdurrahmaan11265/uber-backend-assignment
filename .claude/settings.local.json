@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./mvnw spring-boot:run:*)",
+      "Bash(chmod:*)",
+      "Bash(java:*)",
+      "Bash(sudo apt-get update:*)",
+      "Bash(sudo apt-get install:*)",
+      "Bash(export JAVA_HOME=/usr/lib/jvm/java-21-openjdk-amd64:*)",
+      "Bash(wget:*)",
+      "Bash(sudo gpg:*)",
+      "Bash(sudo tee:*)",
+      "Bash(mongosh:*)",
+      "Bash(curl:*)",
+      "Bash(./mvnw clean:*)",
+      "Bash(pgrep:*)",
+      "Bash(xargs:*)",
+      "Bash(RIDER_TOKEN=\"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJyaWRlckBjYWJjb25uZWN0LmNvbSIsInJvbGUiOiJSSURFUiIsImlhdCI6MTc2NTAyOTE4OCwiZXhwIjoxNzY1MTE1NTg4fQ.WSYDgVOq9h1d8eBGoVjpCRq8gHMexxV0kK4IP_04VLA\")",
+      "Bash(DRIVER_TOKEN=\"eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkcml2ZXJAY2FiY29ubmVjdC5jb20iLCJyb2xlIjoiRFJJVkVSIiwiaWF0IjoxNzY1MDI5MTgyLCJleHAiOjE3NjUxMTU1ODJ9.9M1Y8nHRidcJxY5MrDB3mAuHMGweUdfp5f4zoAUqIzM\":*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
